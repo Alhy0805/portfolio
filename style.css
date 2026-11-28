@@ -395,10 +395,6 @@ main {
   background: linear-gradient(135deg, #eaeaea, #d9d9d9);
 }
 
-.placeholder-one {
-  background: linear-gradient(135deg, #f0f0f0, #b9b9b9);
-}
-
 .placeholder-two {
   background: linear-gradient(135deg, #f2f2f2, #8d8d8d);
 }
